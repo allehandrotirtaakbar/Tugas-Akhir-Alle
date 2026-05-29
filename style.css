@@ -1,0 +1,121 @@
+/* Body */
+html, body, [class*="css"] {
+  font-family: fantasy;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center; 
+}
+
+/* BACKGROUND */
+.stApp {
+    color: white;
+    background-image: url(https://4kwallpapers.com/images/walls/thumbs_3t/8127.png);
+    background-position: center;
+    background-size: cover;
+}
+
+/* Menghilangkan Tombol Deploy */
+[data-testid="stToolbar"] {
+    display: none;
+}
+
+/* Menghilangkan Tombol Menu */
+#MainMenu {
+    visibility: hidden;
+}
+
+/* Menghilangkan Footer */
+footer {
+    visibility: hidden;
+}
+
+/* Menghilangkan Header */
+header {
+    visibility: hidden;
+}
+
+/* Title */
+h1 {
+    color: #21acd6 !important;
+    text-align: center;
+    font-family: fantasy;
+    letter-spacing: 1.5px;
+    font-size: 60px !important;
+    font-weight: normal !important;
+    text-shadow:
+        0px 0px 20px rgba(37, 174, 233, 0.5);
+    margin-top: -40px;
+    margin-bottom: 20px;
+}
+
+/* Subheader */
+h3 {
+    font-size: 38px !important;
+    font-family: fantasy;
+    font-weight: normal;
+    letter-spacing: 1.5px;
+    text-shadow:
+        0px 0px 10px rgba(0, 0, 0, 0.61);
+    margin-top: 50px;
+    margin-bottom: -10px;
+}
+
+/* Teks Input */
+.stTextInput input {
+    background-color: #1e293b !important;
+    color: white !important;
+    border-radius: 5px !important;
+    border: 2.5px solid #38bdf8 !important;
+}
+
+/* Select Kolom */
+div[data-baseweb="select"] {
+    background-color: #1e293b !important;
+    border-radius: 5px !important;
+    border: 2.5px solid #38bdf8 !important;
+    margin-bottom: 40px;
+}
+
+/* Radio */
+.stRadio label {
+    color: white !important;
+    text-align: center !important;
+    display: block;
+    margin-top: 20px;
+    margin-bottom: -10px;
+}
+
+/* Dataframe */
+.stDataFrame {
+    border-radius: 15px;
+    overflow: hidden;
+    border:
+        1px solid rgba(255,255,255,0.1);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #38bdf8;
+    border-radius: 10px;
+}
+
+/* label */
+label {
+    display: block !important;
+    text-align: center !important;
+}
+
+/* Tombol Radio */
+div[role="radiogroup"] {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
